@@ -1,0 +1,33 @@
+# Ignore datasets
+data/
+*.zip
+*.csv
+*.txt
+*.arff
+
+# Ignore credentials
+kaggle.json
+.kaggle/
+access_token
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore environments
+venv/
+env/
+rapids_cuml_env/
+*.egg-info/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large model/checkpoint files if any
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
